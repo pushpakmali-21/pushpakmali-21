@@ -30,10 +30,10 @@
 ## 🚀 Featured Projects
 
  **[MediScript AI](https://github.com/pushpakmali-21/MediscriptAI-v2)**
-is a medical document interpreter that turns prescriptions, lab panels, radiology scans, and pathology reports into plain English using on-device OCR and verified medical RAG.
+Offline-first clinical AI built with FastAPI, Next.js, FAISS, and local Ollama models—decoding prescriptions and lab reports with OCR, grounded medical citations, and encrypted allergy/interaction safety alerts.
 
 **[ASL Sign Language Converter](https://github.com/pushpakmali-21/ASL-Sign-Language-Converter)**
-Real-time sign language digit recognition using MediaPipe and Random Forest — 99% accuracy on a custom dataset, with a live inference pipeline through a Gradio interface.
+Real-time sign language digit recognition using MediaPipe and Random Forest, with a live inference pipeline through a Gradio interface.
  
 **[KrishiBandhu — Market Intelligence Platform](https://github.com/pushpakmali-21/KrishiBandhu)**
 AI-powered agricultural market intelligence platform built with Next.js, Express.js, and Python ML services for Mandi price forecasting, weather risk alerts, and multilingual farmer support.
