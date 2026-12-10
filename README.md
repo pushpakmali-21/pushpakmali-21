@@ -30,7 +30,7 @@
 ## 🚀 Featured Projects
 
  **[MediScript AI](https://github.com/pushpakmali-21/MediscriptAI-v2)**
-MediScript-AI is a medical document interpreter that turns prescriptions, lab panels, radiology scans, and pathology reports into plain English using on-device OCR and verified medical RAG.
+is a medical document interpreter that turns prescriptions, lab panels, radiology scans, and pathology reports into plain English using on-device OCR and verified medical RAG.
 
 **[ASL Sign Language Converter](https://github.com/pushpakmali-21/ASL-Sign-Language-Converter)**
 Real-time sign language digit recognition using MediaPipe and Random Forest — 99% accuracy on a custom dataset, with a live inference pipeline through a Gradio interface.
