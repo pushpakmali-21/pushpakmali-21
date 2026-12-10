@@ -28,16 +28,16 @@
 
 
 ## 🚀 Featured Projects
- 
+
+ **[MediScript AI](https://github.com/pushpakmali-21/MediscriptAI-v2)**
+MediScript-AI is a medical document interpreter that turns prescriptions, lab panels, radiology scans, and pathology reports into plain English using on-device OCR and verified medical RAG.
+
 **[ASL Sign Language Converter](https://github.com/pushpakmali-21/ASL-Sign-Language-Converter)**
 Real-time sign language digit recognition using MediaPipe and Random Forest — 99% accuracy on a custom dataset, with a live inference pipeline through a Gradio interface.
  
 **[KrishiBandhu — Market Intelligence Platform](https://github.com/pushpakmali-21/KrishiBandhu)**
 AI-powered agricultural market intelligence platform built with Next.js, Express.js, and Python ML services for Mandi price forecasting, weather risk alerts, and multilingual farmer support.
  
-**[Workspace Agent](https://github.com/pushpakmali-21/Workspace-Agent)**
-Electron-based MERN + AI remote collaboration platform with secure remote desktop streaming, JWT authentication, and AI-powered voice and screen interactions.
-
 ## 🏆 Leadership & Activities
 - **Technical Team Member**, Data Polaris Club — built a real-time competitive coding platform with live leaderboards for the Train-Z event at Converges 2026, using Express.js
 - coordinated technical setup and execution for Train-Z (Converges 2026)
